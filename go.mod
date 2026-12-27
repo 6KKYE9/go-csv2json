@@ -1,3 +1,3 @@
 module go-csv2json
 
-go 1.21
+go 1.25
